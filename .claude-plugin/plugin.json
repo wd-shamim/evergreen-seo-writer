@@ -1,0 +1,14 @@
+{
+  "name": "evergreen-seo-writer",
+  "displayName": "Evergreen SEO Writer",
+  "version": "0.1.0",
+  "description": "Writes and edits SEO articles that stay accurate: stable text, a dated section for facts that change, and every fact checked against two sources.",
+  "author": {
+    "name": "Shamim",
+    "url": "https://github.com/wd-shamim"
+  },
+  "homepage": "https://github.com/wd-shamim/evergreen-seo-writer",
+  "repository": "https://github.com/wd-shamim/evergreen-seo-writer",
+  "license": "MIT",
+  "keywords": ["seo", "writing", "evergreen-content", "fact-checking", "editing"]
+}

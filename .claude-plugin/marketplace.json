@@ -1,0 +1,16 @@
+{
+  "name": "wd-shamim",
+  "description": "Writing skills by wd-shamim",
+  "owner": {
+    "name": "Shamim",
+    "url": "https://github.com/wd-shamim"
+  },
+  "plugins": [
+    {
+      "name": "evergreen-seo-writer",
+      "source": "./",
+      "description": "Writes and edits SEO articles that stay accurate: stable text, a dated section for facts that change, and every fact checked against two sources.",
+      "category": "writing"
+    }
+  ]
+}

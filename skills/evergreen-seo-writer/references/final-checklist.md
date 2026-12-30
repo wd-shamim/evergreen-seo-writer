@@ -10,6 +10,10 @@ it. Each line says how to test. The rule behind it is in the linked file.
 - [ ] Open every source link again. It loads, and the passage is there.
 - [ ] Search the text for: first, only, record, never, since, always, most, last. Each
       match was checked for scope.
+- [ ] For each row of the dated section, the source is the official page and not a tracker.
+      A row without one is a labelled gap and is listed in the notes.
+- [ ] Look for "couldn't confirm", "appears to" and "some sites say". Each is moved to the
+      notes.
 - [ ] Search for quotation marks, percentages, "we" and "I". Nothing is invented.
 
 ## Stable and dated text ([evergreen-structure.md](evergreen-structure.md))

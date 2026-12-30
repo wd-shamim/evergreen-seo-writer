@@ -22,6 +22,15 @@ To find the origin, follow the links and compare publication dates.
 for its fixtures, the shop for its price, the agency for its rules. It is not enough for
 claims a body makes in its own favour, such as "the most popular app".
 
+**Your own memory is not a source.** This includes things that feel too well known to
+check, such as the plot of a famous film. Find two sources for the detail or leave it out.
+
+**Trackers and aggregators count as one source together.** Sites that collect streaming
+listings, prices or schedules from elsewhere often share the same data. Use them to learn
+which official pages to open. A listing goes into the article only when the service's or
+seller's own page for that country confirms it. A tracker plus an article that may have
+used it is not enough.
+
 What an article argues or recommends doesn't need two sources, but the facts under it do.
 Neither do things any reader can see are true.
 
@@ -46,10 +55,14 @@ listing is a wrong answer.
 | A source can't be opened | It doesn't count. Look for another, or leave the fact out |
 | Only one source, and it isn't official for that fact | Leave it out and report it |
 | The sources agree only on part | Use that part: "2019" when they differ on the day |
-| The fact is central and can't be confirmed | Tell the reader it is unconfirmed and where it will be announced |
+| The fact is central and nobody has announced it | Tell the reader so, and where it will be announced |
+| A central changing fact exists, but the official page won't open | Leave a labelled gap such as `[confirm on the service's page: subscription or rent?]`. Put what the tracker said in the notes, with the link the user should open |
 
 Never settle a conflict by choosing the likelier number, taking an average, or using a
 vague phrase that hides the gap. Leaving out a detail is a normal result.
+
+Keep your doubts out of the article. "We couldn't confirm whether it is on [service]" still
+plants the claim. It belongs in the notes to the user.
 
 ## Words that need a second look
 
@@ -65,8 +78,9 @@ If any answer is unclear, narrow the claim or drop the word.
 
 ## Never invent
 
-- Quotes. Use the exact words from a source you opened and link to it. Translate only if
-  you say so.
+- Quotes. Use the exact words from the original piece, opened by you, and link to it. An
+  excerpt on a review-collecting site has lost its context: find the original or don't
+  quote it. Translate only if you say so.
 - Reviews, ratings, testimonials or reader comments.
 - Statistics, survey results or percentages.
 - Experience. Don't write "we tested", "I watched" or "in our experience" unless the user

@@ -47,7 +47,6 @@ After:
 >
 > | Country | Service | How | Source |
 > | --- | --- | --- | --- |
-> | US | Amazon Prime Video store | Buy, by episode or season | [Amazon.com](https://www.amazon.com/gp/video/detail/B0GNJC3XNX) |
 > | UK | Netflix | Subscription | [Netflix UK](https://www.netflix.com/gb/title/70143836) |
 
 The first version is wrong as soon as the price or service changes. In the second, only the

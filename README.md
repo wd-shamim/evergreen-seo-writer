@@ -43,11 +43,12 @@ After:
 > Start with the series itself: five seasons, 62 episodes. Then watch El Camino, a film
 > that picks up after the last episode.
 >
-> **Where it is streaming now.** Last checked: [date]
+> **Where it is streaming now.** Last checked: 30 December 2026
 >
 > | Country | Service | How | Source |
 > | --- | --- | --- | --- |
-> | US | [service] | [subscription, rent or buy] | [service page] |
+> | US | Amazon Prime Video store | Buy, by episode or season | [Amazon.com](https://www.amazon.com/gp/video/detail/B0GNJC3XNX) |
+> | UK | Netflix | Subscription | [Netflix UK](https://www.netflix.com/gb/title/70143836) |
 
 The first version is wrong as soon as the price or service changes. In the second, only the
 table ever needs an edit. The full version, with sources, is in

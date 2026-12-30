@@ -20,7 +20,7 @@ the factual parts, quotes nobody it hasn't read, and leaves marked gaps for the 
 
 What goes wrong:
 
-- The visit to the cinema with the kids is invented.
+- Watching it with the kids is invented. The user sent no notes and said nothing about it.
 - "Critics everywhere" can't be checked, and no critic is named.
 - Nothing helps a parent decide: no warning, no reason for the score.
 - The running time is given as certain although sources differ.

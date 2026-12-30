@@ -2,8 +2,9 @@
 
 **Request:** "Where to watch Breaking Bad, for someone starting from zero. US and UK."
 
-Values in square brackets are changing facts. In a real article they come from each
-service's own page on the day of checking.
+The "after" table was filled from each service's own page on the date it shows. It is an
+example and is not kept up to date, so check the services before you rely on it. The square
+brackets in the "before" text stand for values we didn't want to invent.
 
 ## Before
 
@@ -36,16 +37,15 @@ What goes wrong:
 >
 > ## Where it is streaming now
 >
-> Last checked: [date]
+> Last checked: 30 December 2026
 >
 > | Country | Title | Service | How | Source |
 > | --- | --- | --- | --- | --- |
-> | US | Breaking Bad | [service] | [subscription, rent or buy] | [service page] |
-> | US | El Camino | [service] | [subscription, rent or buy] | [service page] |
-> | US | Better Call Saul | [service] | [subscription, rent or buy] | [service page] |
-> | UK | Breaking Bad | [service] | [subscription, rent or buy] | [service page] |
-> | UK | El Camino | [service] | [subscription, rent or buy] | [service page] |
-> | UK | Better Call Saul | [service] | [subscription, rent or buy] | [service page] |
+> | US | Breaking Bad | Amazon Prime Video store | Buy, by episode or season | [Amazon.com](https://www.amazon.com/gp/video/detail/B0GNJC3XNX) |
+> | US | Better Call Saul | Amazon Prime Video store | Buy | [Amazon.com](https://www.amazon.com/gp/video/detail/B0B8JVNWXM) |
+> | UK | Breaking Bad | Netflix | Subscription | [Netflix UK](https://www.netflix.com/gb/title/70143836) |
+> | UK | El Camino | Netflix | Subscription | [Netflix UK](https://www.netflix.com/gb/title/81078819) |
+> | UK | Better Call Saul | Netflix | Subscription | [Netflix UK](https://www.netflix.com/gb/title/80021955) |
 >
 > Search the service for the title before you pay. Catalogs differ by country.
 >
@@ -73,10 +73,21 @@ in El Camino and Better Call Saul without spoiling the ending.
 | El Camino is a 2019 film set after the finale | [Netflix Tudum](https://www.netflix.com/tudum/articles/breaking-bad-best-episodes) | [The Ringer](https://www.theringer.com/2019/09/30/tv/breaking-bad-episodes-ranking) |
 | Better Call Saul: prequel, six seasons, 2015 to 2022 | [epguides](https://epguides.com/BetterCallSaul/) | [Wikipedia](https://en.wikipedia.org/wiki/Better_Call_Saul) |
 
-The order is advice, so it has no source. The reasons for it are in the list.
+The order is advice, so it has no source. The reasons for it are in the list. The streaming
+rows rest on one source each, the service itself, which is official for its own catalog.
 
 ## Facts left out
 
+- **Netflix in the US, for all three titles.** The check was made from outside the US, and
+  Netflix answered with another country's prices and catalog. That page can't confirm a US
+  listing.
+- **El Camino in the US.** No service page confirmed it, so it has no US row. Amazon.com sells
+  a film called [El Camino](https://www.amazon.com/gp/video/detail/B0GCGS4GT1), but that is a
+  different film about a man named Miguel.
+- **Apple TV, in both countries.** Its pages list the two series, but showed no price or
+  offer when opened.
+- **Fandango at Home in the US, Amazon and Sky Store in the UK.** Their pages were blocked or
+  came up empty, so they are not in the table. That doesn't mean they lack the titles.
 - **New projects in the same world.** Nothing official was found, so nothing is said.
 - **Prices.** They belong in the table only if the site will recheck them monthly.
 
